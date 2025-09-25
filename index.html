@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up & Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+
+    
+    <div id="sign-up" class="form-box">
+      <h1>Create Account</h1>
+      <form onsubmit="signUp(event)">
+        <input type="text" placeholder="First Name" required id="first-name">
+        <input type="text" placeholder="Last Name" required id="last-name">
+        <input type="email" placeholder="Email Address" required id="email">
+        <input type="password" placeholder="Password" required id="password">
+        <button type="submit">Sign Up</button>
+      </form>
+    </div>
+
+    
+    <div id="log-in" class="form-box hidden">
+      <h1>Welcome Back</h1>
+      <form onsubmit="logIn(event)">
+        <input type="email" placeholder="Email Address" required id="login-email">
+        <input type="password" placeholder="Password" required id="login-password">
+        <button type="submit">Log In</button>
+      </form>
+    </div>
+
+    
+    <p id="message"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
